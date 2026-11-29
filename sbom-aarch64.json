@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-20T09:11:34Z",
+  "generated": "2026-11-29T21:31:03Z",
   "image": "backrest",
   "tags": {
     "latest-aarch64": {
       "app_version": "1.14.1",
       "arch": "aarch64",
-      "generated": "2026-11-20T09:08:46Z",
+      "generated": "2026-11-29T21:28:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -77,7 +77,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -105,7 +105,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -147,14 +147,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -168,7 +168,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -224,7 +224,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -238,7 +238,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.19.1_7"
+            "version": "0.20.0"
           }
         ],
         "go": [
@@ -306,7 +306,7 @@
           {
             "name": "cel.dev/expr",
             "purl": "",
-            "version": "v0.25.1"
+            "version": "v0.25.3"
           },
           {
             "name": "cloud.google.com/go",
@@ -331,17 +331,17 @@
           {
             "name": "cloud.google.com/go/iam",
             "purl": "",
-            "version": "v1.7.0"
+            "version": "v1.14.0"
           },
           {
             "name": "cloud.google.com/go/monitoring",
             "purl": "",
-            "version": "v1.24.3"
+            "version": "v1.30.0"
           },
           {
             "name": "cloud.google.com/go/storage",
             "purl": "",
-            "version": "v1.62.2"
+            "version": "v1.69.0"
           },
           {
             "name": "connectrpc.com/connect",
@@ -391,7 +391,7 @@
           {
             "name": "github.com/Backblaze/blazer",
             "purl": "",
-            "version": "v0.7.2"
+            "version": "v0.9.0"
           },
           {
             "name": "github.com/FilenCloudDienste/filen-sdk-go",
@@ -406,17 +406,17 @@
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
             "purl": "",
-            "version": "v1.31.0"
+            "version": "v1.35.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/IBM/go-sdk-core/v5",
@@ -806,7 +806,7 @@
           {
             "name": "github.com/envoyproxy/go-control-plane/envoy",
             "purl": "",
-            "version": "v1.37.0"
+            "version": "v1.39.1-0.20260819172001-e6e3fd93e4be"
           },
           {
             "name": "github.com/envoyproxy/protoc-gen-validate",
@@ -864,14 +864,9 @@
             "version": "v5.9.2"
           },
           {
-            "name": "github.com/go-ini/ini",
-            "purl": "",
-            "version": "v1.67.0"
-          },
-          {
             "name": "github.com/go-jose/go-jose/v4",
             "purl": "",
-            "version": "v4.1.4"
+            "version": "v4.1.6"
           },
           {
             "name": "github.com/go-logr/logr",
@@ -1166,7 +1161,7 @@
           {
             "name": "github.com/minio/minio-go/v7",
             "purl": "",
-            "version": "v7.1.0"
+            "version": "v7.4.1"
           },
           {
             "name": "github.com/minio/minlz",
@@ -1351,7 +1346,7 @@
           {
             "name": "github.com/restic/chunker",
             "purl": "",
-            "version": "v0.4.0"
+            "version": "v0.5.0"
           },
           {
             "name": "github.com/restic/restic",
@@ -1441,7 +1436,7 @@
           {
             "name": "github.com/spiffe/go-spiffe/v2",
             "purl": "",
-            "version": "v2.6.0"
+            "version": "v2.8.1"
           },
           {
             "name": "github.com/stangelandcl/ppmd",
@@ -1461,7 +1456,7 @@
           {
             "name": "github.com/tinylib/msgp",
             "purl": "",
-            "version": "v1.6.1"
+            "version": "v1.6.4"
           },
           {
             "name": "github.com/tklauser/go-sysconf",
@@ -1546,12 +1541,12 @@
           {
             "name": "go.opentelemetry.io/contrib/detectors/gcp",
             "purl": "",
-            "version": "v1.42.0"
+            "version": "v1.45.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
             "purl": "",
-            "version": "v0.67.0"
+            "version": "v0.68.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
@@ -1564,6 +1559,11 @@
             "version": "v1.45.0"
           },
           {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
             "version": "v1.45.0"
@@ -1571,12 +1571,12 @@
           {
             "name": "go.opentelemetry.io/otel/sdk",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk/metric",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
@@ -1676,7 +1676,7 @@
           {
             "name": "google.golang.org/genproto",
             "purl": "",
-            "version": "v0.0.0-20260319201613-d00831a3d3e7"
+            "version": "v0.0.0-20261012220534-4341edf3f941"
           },
           {
             "name": "google.golang.org/genproto/googleapis/api",
@@ -1697,6 +1697,11 @@
             "name": "google.golang.org/protobuf",
             "purl": "",
             "version": "v1.36.11"
+          },
+          {
+            "name": "gopkg.in/ini.v1",
+            "purl": "",
+            "version": "v1.67.3"
           },
           {
             "name": "gopkg.in/natefinch/lumberjack.v2",
@@ -1775,20 +1780,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 41,
-        "go": 293,
+        "go": 294,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 334
+        "total": 335
       }
     },
     "pkg-aarch64": {
       "app_version": "1.14.1_6",
       "arch": "aarch64",
-      "generated": "2026-11-20T09:08:50Z",
+      "generated": "2026-11-29T21:28:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1860,7 +1865,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1888,7 +1893,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1930,14 +1935,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1951,7 +1956,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -1972,7 +1977,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2007,7 +2012,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2021,7 +2026,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -2042,7 +2047,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -2084,7 +2089,7 @@
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.19.1_7"
+            "version": "0.20.0"
           }
         ],
         "go": [
@@ -2096,7 +2101,7 @@
           {
             "name": "cel.dev/expr",
             "purl": "",
-            "version": "v0.25.1"
+            "version": "v0.25.3"
           },
           {
             "name": "cloud.google.com/go",
@@ -2121,17 +2126,17 @@
           {
             "name": "cloud.google.com/go/iam",
             "purl": "",
-            "version": "v1.7.0"
+            "version": "v1.14.0"
           },
           {
             "name": "cloud.google.com/go/monitoring",
             "purl": "",
-            "version": "v1.24.3"
+            "version": "v1.30.0"
           },
           {
             "name": "cloud.google.com/go/storage",
             "purl": "",
-            "version": "v1.62.2"
+            "version": "v1.69.0"
           },
           {
             "name": "connectrpc.com/connect",
@@ -2181,7 +2186,7 @@
           {
             "name": "github.com/Backblaze/blazer",
             "purl": "",
-            "version": "v0.7.2"
+            "version": "v0.9.0"
           },
           {
             "name": "github.com/FilenCloudDienste/filen-sdk-go",
@@ -2196,17 +2201,17 @@
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
             "purl": "",
-            "version": "v1.31.0"
+            "version": "v1.35.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/IBM/go-sdk-core/v5",
@@ -2596,7 +2601,7 @@
           {
             "name": "github.com/envoyproxy/go-control-plane/envoy",
             "purl": "",
-            "version": "v1.37.0"
+            "version": "v1.39.1-0.20260819172001-e6e3fd93e4be"
           },
           {
             "name": "github.com/envoyproxy/protoc-gen-validate",
@@ -2654,14 +2659,9 @@
             "version": "v5.9.2"
           },
           {
-            "name": "github.com/go-ini/ini",
-            "purl": "",
-            "version": "v1.67.0"
-          },
-          {
             "name": "github.com/go-jose/go-jose/v4",
             "purl": "",
-            "version": "v4.1.4"
+            "version": "v4.1.6"
           },
           {
             "name": "github.com/go-logr/logr",
@@ -2956,7 +2956,7 @@
           {
             "name": "github.com/minio/minio-go/v7",
             "purl": "",
-            "version": "v7.1.0"
+            "version": "v7.4.1"
           },
           {
             "name": "github.com/minio/minlz",
@@ -3141,7 +3141,7 @@
           {
             "name": "github.com/restic/chunker",
             "purl": "",
-            "version": "v0.4.0"
+            "version": "v0.5.0"
           },
           {
             "name": "github.com/restic/restic",
@@ -3231,7 +3231,7 @@
           {
             "name": "github.com/spiffe/go-spiffe/v2",
             "purl": "",
-            "version": "v2.6.0"
+            "version": "v2.8.1"
           },
           {
             "name": "github.com/stangelandcl/ppmd",
@@ -3251,7 +3251,7 @@
           {
             "name": "github.com/tinylib/msgp",
             "purl": "",
-            "version": "v1.6.1"
+            "version": "v1.6.4"
           },
           {
             "name": "github.com/tklauser/go-sysconf",
@@ -3336,12 +3336,12 @@
           {
             "name": "go.opentelemetry.io/contrib/detectors/gcp",
             "purl": "",
-            "version": "v1.42.0"
+            "version": "v1.45.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
             "purl": "",
-            "version": "v0.67.0"
+            "version": "v0.68.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
@@ -3354,6 +3354,11 @@
             "version": "v1.45.0"
           },
           {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
             "version": "v1.45.0"
@@ -3361,12 +3366,12 @@
           {
             "name": "go.opentelemetry.io/otel/sdk",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk/metric",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
@@ -3466,7 +3471,7 @@
           {
             "name": "google.golang.org/genproto",
             "purl": "",
-            "version": "v0.0.0-20260319201613-d00831a3d3e7"
+            "version": "v0.0.0-20261012220534-4341edf3f941"
           },
           {
             "name": "google.golang.org/genproto/googleapis/api",
@@ -3487,6 +3492,11 @@
             "name": "google.golang.org/protobuf",
             "purl": "",
             "version": "v1.36.11"
+          },
+          {
+            "name": "gopkg.in/ini.v1",
+            "purl": "",
+            "version": "v1.67.3"
           },
           {
             "name": "gopkg.in/natefinch/lumberjack.v2",
@@ -3565,20 +3575,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 42,
-        "go": 293,
+        "go": 294,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 335
+        "total": 336
       }
     },
     "pkg-latest-aarch64": {
       "app_version": "1.14.1_6",
       "arch": "aarch64",
-      "generated": "2026-11-20T09:08:54Z",
+      "generated": "2026-11-29T21:28:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3650,7 +3660,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3678,7 +3688,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3720,14 +3730,14 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p4"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3741,7 +3751,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3762,7 +3772,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p6"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3797,7 +3807,7 @@
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p1"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3811,7 +3821,7 @@
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p5"
+            "version": "15.1p7"
           },
           {
             "licenses": [
@@ -3832,7 +3842,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -3860,7 +3870,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -3874,7 +3884,7 @@
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.19.1_7"
+            "version": "0.20.0"
           }
         ],
         "go": [
@@ -3886,7 +3896,7 @@
           {
             "name": "cel.dev/expr",
             "purl": "",
-            "version": "v0.25.1"
+            "version": "v0.25.3"
           },
           {
             "name": "cloud.google.com/go",
@@ -3911,17 +3921,17 @@
           {
             "name": "cloud.google.com/go/iam",
             "purl": "",
-            "version": "v1.7.0"
+            "version": "v1.14.0"
           },
           {
             "name": "cloud.google.com/go/monitoring",
             "purl": "",
-            "version": "v1.24.3"
+            "version": "v1.30.0"
           },
           {
             "name": "cloud.google.com/go/storage",
             "purl": "",
-            "version": "v1.62.2"
+            "version": "v1.69.0"
           },
           {
             "name": "connectrpc.com/connect",
@@ -3971,7 +3981,7 @@
           {
             "name": "github.com/Backblaze/blazer",
             "purl": "",
-            "version": "v0.7.2"
+            "version": "v0.9.0"
           },
           {
             "name": "github.com/FilenCloudDienste/filen-sdk-go",
@@ -3986,17 +3996,17 @@
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/detectors/gcp",
             "purl": "",
-            "version": "v1.31.0"
+            "version": "v1.35.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/exporter/metric",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/GoogleCloudPlatform/opentelemetry-operations-go/internal/resourcemapping",
             "purl": "",
-            "version": "v0.55.0"
+            "version": "v0.57.0"
           },
           {
             "name": "github.com/IBM/go-sdk-core/v5",
@@ -4386,7 +4396,7 @@
           {
             "name": "github.com/envoyproxy/go-control-plane/envoy",
             "purl": "",
-            "version": "v1.37.0"
+            "version": "v1.39.1-0.20260819172001-e6e3fd93e4be"
           },
           {
             "name": "github.com/envoyproxy/protoc-gen-validate",
@@ -4444,14 +4454,9 @@
             "version": "v5.9.2"
           },
           {
-            "name": "github.com/go-ini/ini",
-            "purl": "",
-            "version": "v1.67.0"
-          },
-          {
             "name": "github.com/go-jose/go-jose/v4",
             "purl": "",
-            "version": "v4.1.4"
+            "version": "v4.1.6"
           },
           {
             "name": "github.com/go-logr/logr",
@@ -4746,7 +4751,7 @@
           {
             "name": "github.com/minio/minio-go/v7",
             "purl": "",
-            "version": "v7.1.0"
+            "version": "v7.4.1"
           },
           {
             "name": "github.com/minio/minlz",
@@ -4931,7 +4936,7 @@
           {
             "name": "github.com/restic/chunker",
             "purl": "",
-            "version": "v0.4.0"
+            "version": "v0.5.0"
           },
           {
             "name": "github.com/restic/restic",
@@ -5021,7 +5026,7 @@
           {
             "name": "github.com/spiffe/go-spiffe/v2",
             "purl": "",
-            "version": "v2.6.0"
+            "version": "v2.8.1"
           },
           {
             "name": "github.com/stangelandcl/ppmd",
@@ -5041,7 +5046,7 @@
           {
             "name": "github.com/tinylib/msgp",
             "purl": "",
-            "version": "v1.6.1"
+            "version": "v1.6.4"
           },
           {
             "name": "github.com/tklauser/go-sysconf",
@@ -5126,12 +5131,12 @@
           {
             "name": "go.opentelemetry.io/contrib/detectors/gcp",
             "purl": "",
-            "version": "v1.42.0"
+            "version": "v1.45.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc",
             "purl": "",
-            "version": "v0.67.0"
+            "version": "v0.68.0"
           },
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
@@ -5144,6 +5149,11 @@
             "version": "v1.45.0"
           },
           {
+            "name": "go.opentelemetry.io/otel/log",
+            "purl": "",
+            "version": "v1.47.0"
+          },
+          {
             "name": "go.opentelemetry.io/otel/metric",
             "purl": "",
             "version": "v1.45.0"
@@ -5151,12 +5161,12 @@
           {
             "name": "go.opentelemetry.io/otel/sdk",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/sdk/metric",
             "purl": "",
-            "version": "v1.43.0"
+            "version": "v1.47.0"
           },
           {
             "name": "go.opentelemetry.io/otel/trace",
@@ -5256,7 +5266,7 @@
           {
             "name": "google.golang.org/genproto",
             "purl": "",
-            "version": "v0.0.0-20260319201613-d00831a3d3e7"
+            "version": "v0.0.0-20261012220534-4341edf3f941"
           },
           {
             "name": "google.golang.org/genproto/googleapis/api",
@@ -5277,6 +5287,11 @@
             "name": "google.golang.org/protobuf",
             "purl": "",
             "version": "v1.36.11"
+          },
+          {
+            "name": "gopkg.in/ini.v1",
+            "purl": "",
+            "version": "v1.67.3"
           },
           {
             "name": "gopkg.in/natefinch/lumberjack.v2",
@@ -5355,14 +5370,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 42,
-        "go": 293,
+        "go": 294,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 335
+        "total": 336
       }
     }
   }
