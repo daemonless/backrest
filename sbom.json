@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T00:26:53Z",
+  "generated": "2026-12-11T17:19:07Z",
   "image": "backrest",
   "tags": {
     "latest-amd64": {
-      "app_version": "1.15.0",
+      "app_version": "1.15.1",
       "arch": "amd64",
-      "generated": "2026-12-11T00:24:40Z",
+      "generated": "2026-12-11T17:18:28Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -301,14 +301,14 @@
               "MIT"
             ],
             "name": "rclone",
-            "version": "1.76.0_1"
+            "version": "1.76.0_2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.20.0"
+            "version": "0.20.0_1"
           }
         ],
         "go": [
@@ -870,7 +870,7 @@
           {
             "name": "github.com/garethgeorge/backrest",
             "purl": "",
-            "version": "v1.15.0+dirty"
+            "version": "v1.15.1+dirty"
           },
           {
             "name": "github.com/gdamore/encoding",
@@ -1880,9 +1880,9 @@
       }
     },
     "pkg-amd64": {
-      "app_version": "1.14.1_6",
+      "app_version": "1.14.1_7",
       "arch": "amd64",
-      "generated": "2026-12-11T00:24:04Z",
+      "generated": "2026-12-11T17:17:34Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2129,7 +2129,7 @@
               "GPLv3"
             ],
             "name": "backrest",
-            "version": "1.14.1_6"
+            "version": "1.14.1_7"
           },
           {
             "licenses": [
@@ -2185,14 +2185,14 @@
               "MIT"
             ],
             "name": "rclone",
-            "version": "1.76.0_1"
+            "version": "1.76.0_2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.20.0"
+            "version": "0.20.0_1"
           }
         ],
         "go": [
@@ -3634,7 +3634,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           },
           {
             "name": "storj.io/common",
