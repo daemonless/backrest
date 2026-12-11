@@ -18,14 +18,8 @@ Backrest is a web-accessible backup solution built on top of restic. Backrest pr
 | **Source** | [https://github.com/garethgeorge/backrest](https://github.com/garethgeorge/backrest) |
 | **Website** | [https://garethgeorge.github.io/backrest](https://garethgeorge.github.io/backrest) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -117,6 +111,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Backrest** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install backrest
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -166,6 +168,13 @@ Open `http://<server>:9898` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `9898` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
