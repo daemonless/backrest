@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:19:07Z",
+  "generated": "2026-12-13T22:45:17Z",
   "image": "backrest",
   "tags": {
     "latest-amd64": {
@@ -3689,9 +3689,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.14.1_6",
+      "app_version": "1.14.1_7",
       "arch": "amd64",
-      "generated": "2026-12-11T00:26:06Z",
+      "generated": "2026-12-13T22:44:31Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3938,7 +3938,7 @@
               "GPLv3"
             ],
             "name": "backrest",
-            "version": "1.14.1_6"
+            "version": "1.14.1_7"
           },
           {
             "licenses": [
@@ -3994,14 +3994,14 @@
               "MIT"
             ],
             "name": "rclone",
-            "version": "1.76.0_1"
+            "version": "1.76.0_2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "restic",
-            "version": "0.20.0"
+            "version": "0.20.0_1"
           }
         ],
         "go": [
@@ -5443,7 +5443,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "storj.io/common",
