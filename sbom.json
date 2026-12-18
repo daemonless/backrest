@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-13T22:45:17Z",
+  "generated": "2026-12-18T00:16:28Z",
   "image": "backrest",
   "tags": {
     "latest-amd64": {
       "app_version": "1.15.1",
       "arch": "amd64",
-      "generated": "2026-12-11T17:18:28Z",
+      "generated": "2026-12-18T00:14:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1880,9 +1880,9 @@
       }
     },
     "pkg-amd64": {
-      "app_version": "1.14.1_7",
+      "app_version": "1.15.1",
       "arch": "amd64",
-      "generated": "2026-12-11T17:17:34Z",
+      "generated": "2026-12-18T00:15:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2129,7 +2129,7 @@
               "GPLv3"
             ],
             "name": "backrest",
-            "version": "1.14.1_7"
+            "version": "1.15.1"
           },
           {
             "licenses": [
@@ -2199,7 +2199,7 @@
           {
             "name": "al.essio.dev/pkg/shellescape",
             "purl": "",
-            "version": "v1.6.0"
+            "version": "v1.6.1"
           },
           {
             "name": "cel.dev/expr",
@@ -2244,7 +2244,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.20.0"
+            "version": "v1.21.1"
           },
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
@@ -2622,6 +2622,16 @@
             "version": "v2.4.0"
           },
           {
+            "name": "github.com/containerd/errdefs",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/containerd/errdefs/pkg",
+            "purl": "",
+            "version": "v0.3.0"
+          },
+          {
             "name": "github.com/coreos/go-semver",
             "purl": "",
             "version": "v0.3.1"
@@ -2652,14 +2662,29 @@
             "version": "v1.9.4"
           },
           {
+            "name": "github.com/distribution/reference",
+            "purl": "",
+            "version": "v0.6.0"
+          },
+          {
             "name": "github.com/djherbis/buffer",
             "purl": "",
-            "version": "v1.2.0"
+            "version": "v1.2.1"
           },
           {
             "name": "github.com/djherbis/nio/v3",
             "purl": "",
             "version": "v3.0.1"
+          },
+          {
+            "name": "github.com/docker/go-connections",
+            "purl": "",
+            "version": "v0.8.2"
+          },
+          {
+            "name": "github.com/docker/go-units",
+            "purl": "",
+            "version": "v0.5.0"
           },
           {
             "name": "github.com/dromara/dongle",
@@ -2684,7 +2709,7 @@
           {
             "name": "github.com/eclipse/paho.golang",
             "purl": "",
-            "version": "v0.23.0"
+            "version": "v0.24.0"
           },
           {
             "name": "github.com/elithrar/simple-scrypt",
@@ -2714,7 +2739,7 @@
           {
             "name": "github.com/felixge/httpsnoop",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.0.4"
           },
           {
             "name": "github.com/flynn/noise",
@@ -2745,11 +2770,6 @@
             "name": "github.com/geoffgarside/ber",
             "purl": "",
             "version": "v1.2.0"
-          },
-          {
-            "name": "github.com/gitploy-io/cronexpr",
-            "purl": "",
-            "version": "v0.2.2"
           },
           {
             "name": "github.com/go-chi/chi/v5",
@@ -2819,7 +2839,7 @@
           {
             "name": "github.com/gofrs/flock",
             "purl": "",
-            "version": "v0.13.0"
+            "version": "v0.13.2"
           },
           {
             "name": "github.com/gogo/protobuf",
@@ -2829,7 +2849,7 @@
           {
             "name": "github.com/golang-jwt/jwt/v5",
             "purl": "",
-            "version": "v5.3.1"
+            "version": "v5.4.0"
           },
           {
             "name": "github.com/google/btree",
@@ -2875,6 +2895,11 @@
             "name": "github.com/gorilla/websocket",
             "purl": "",
             "version": "v1.5.3"
+          },
+          {
+            "name": "github.com/hashicorp/cronexpr",
+            "purl": "",
+            "version": "v1.1.3"
           },
           {
             "name": "github.com/hashicorp/errwrap",
@@ -3024,12 +3049,12 @@
           {
             "name": "github.com/mattn/go-colorable",
             "purl": "",
-            "version": "v0.1.15"
+            "version": "v0.1.16"
           },
           {
             "name": "github.com/mattn/go-isatty",
             "purl": "",
-            "version": "v0.0.22"
+            "version": "v0.0.24"
           },
           {
             "name": "github.com/mattn/go-runewidth",
@@ -3077,6 +3102,21 @@
             "version": "v1.1.0"
           },
           {
+            "name": "github.com/moby/docker-image-spec",
+            "purl": "",
+            "version": "v1.3.1"
+          },
+          {
+            "name": "github.com/moby/moby/api",
+            "purl": "",
+            "version": "v1.57.0"
+          },
+          {
+            "name": "github.com/moby/moby/client",
+            "purl": "",
+            "version": "v0.6.3"
+          },
+          {
             "name": "github.com/munnerz/goautoneg",
             "purl": "",
             "version": "v0.0.0-20191010083416-a7dc8b61c822"
@@ -3089,12 +3129,12 @@
           {
             "name": "github.com/ncruces/go-sqlite3",
             "purl": "",
-            "version": "v0.35.1"
+            "version": "v0.38.2"
           },
           {
-            "name": "github.com/ncruces/go-sqlite3-wasm/v3",
+            "name": "github.com/ncruces/go-sqlite3-wasm/v6",
             "purl": "",
-            "version": "v3.1.35302"
+            "version": "v6.7.35401"
           },
           {
             "name": "github.com/ncruces/julianday",
@@ -3109,7 +3149,7 @@
           {
             "name": "github.com/nicholas-fedor/shoutrrr",
             "purl": "",
-            "version": "v0.16.1"
+            "version": "v0.25.1"
           },
           {
             "name": "github.com/nwaples/rardecode/v2",
@@ -3120,6 +3160,16 @@
             "name": "github.com/oklog/ulid/v2",
             "purl": "",
             "version": "v2.1.2"
+          },
+          {
+            "name": "github.com/opencontainers/go-digest",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/opencontainers/image-spec",
+            "purl": "",
+            "version": "v1.1.1"
           },
           {
             "name": "github.com/oracle/oci-go-sdk/v65",
@@ -3174,7 +3224,7 @@
           {
             "name": "github.com/pkg/sftp",
             "purl": "",
-            "version": "v1.13.10"
+            "version": "v1.13.13"
           },
           {
             "name": "github.com/pkg/xattr",
@@ -3189,22 +3239,22 @@
           {
             "name": "github.com/prometheus/client_golang",
             "purl": "",
-            "version": "v1.23.2"
+            "version": "v1.25.0"
           },
           {
             "name": "github.com/prometheus/client_model",
             "purl": "",
-            "version": "v0.6.2"
+            "version": "v0.6.3"
           },
           {
             "name": "github.com/prometheus/common",
             "purl": "",
-            "version": "v0.69.0"
+            "version": "v0.72.1"
           },
           {
             "name": "github.com/prometheus/procfs",
             "purl": "",
-            "version": "v0.21.0"
+            "version": "v0.22.0"
           },
           {
             "name": "github.com/putdotio/go-putio/putio",
@@ -3449,7 +3499,7 @@
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
             "purl": "",
-            "version": "v0.70.0"
+            "version": "v0.60.0"
           },
           {
             "name": "go.opentelemetry.io/otel",
@@ -3519,7 +3569,12 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.53.0"
+            "version": "v0.60.0"
+          },
+          {
+            "name": "golang.org/x/crypto/openpgp",
+            "purl": "",
+            "version": "v0.1.0-deprecated"
           },
           {
             "name": "golang.org/x/exp",
@@ -3534,12 +3589,12 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.56.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/oauth2",
             "purl": "",
-            "version": "v0.37.0"
+            "version": "v0.38.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -3549,17 +3604,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.46.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.48.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.38.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -3579,22 +3634,22 @@
           {
             "name": "google.golang.org/genproto/googleapis/api",
             "purl": "",
-            "version": "v0.0.0-20260622175928-b703f567277d"
+            "version": "v0.0.0-20261202194610-22e8acf14972"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20260622175928-b703f567277d"
+            "version": "v0.0.0-20261202194610-22e8acf14972"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.81.1"
+            "version": "v1.85.0"
           },
           {
             "name": "google.golang.org/protobuf",
             "purl": "",
-            "version": "v1.36.11"
+            "version": "v1.36.12"
           },
           {
             "name": "gopkg.in/ini.v1",
@@ -3622,6 +3677,26 @@
             "version": "v3.0.1"
           },
           {
+            "name": "mellium.im/reader",
+            "purl": "",
+            "version": "v0.1.0"
+          },
+          {
+            "name": "mellium.im/sasl",
+            "purl": "",
+            "version": "v0.3.2"
+          },
+          {
+            "name": "mellium.im/xmlstream",
+            "purl": "",
+            "version": "v0.15.4"
+          },
+          {
+            "name": "mellium.im/xmpp",
+            "purl": "",
+            "version": "v0.23.0"
+          },
+          {
             "name": "moul.io/http2curl/v2",
             "purl": "",
             "version": "v2.3.0"
@@ -3634,7 +3709,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.12"
+            "version": "v1.27.0"
           },
           {
             "name": "storj.io/common",
@@ -3678,20 +3753,20 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 44,
-        "go": 294,
+        "go": 309,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 338
+        "total": 353
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.14.1_7",
+      "app_version": "1.15.1",
       "arch": "amd64",
-      "generated": "2026-12-13T22:44:31Z",
+      "generated": "2026-12-18T00:14:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3938,7 +4013,7 @@
               "GPLv3"
             ],
             "name": "backrest",
-            "version": "1.14.1_7"
+            "version": "1.15.1"
           },
           {
             "licenses": [
@@ -4008,7 +4083,7 @@
           {
             "name": "al.essio.dev/pkg/shellescape",
             "purl": "",
-            "version": "v1.6.0"
+            "version": "v1.6.1"
           },
           {
             "name": "cel.dev/expr",
@@ -4053,7 +4128,7 @@
           {
             "name": "connectrpc.com/connect",
             "purl": "",
-            "version": "v1.20.0"
+            "version": "v1.21.1"
           },
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
@@ -4431,6 +4506,16 @@
             "version": "v2.4.0"
           },
           {
+            "name": "github.com/containerd/errdefs",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/containerd/errdefs/pkg",
+            "purl": "",
+            "version": "v0.3.0"
+          },
+          {
             "name": "github.com/coreos/go-semver",
             "purl": "",
             "version": "v0.3.1"
@@ -4461,14 +4546,29 @@
             "version": "v1.9.4"
           },
           {
+            "name": "github.com/distribution/reference",
+            "purl": "",
+            "version": "v0.6.0"
+          },
+          {
             "name": "github.com/djherbis/buffer",
             "purl": "",
-            "version": "v1.2.0"
+            "version": "v1.2.1"
           },
           {
             "name": "github.com/djherbis/nio/v3",
             "purl": "",
             "version": "v3.0.1"
+          },
+          {
+            "name": "github.com/docker/go-connections",
+            "purl": "",
+            "version": "v0.8.2"
+          },
+          {
+            "name": "github.com/docker/go-units",
+            "purl": "",
+            "version": "v0.5.0"
           },
           {
             "name": "github.com/dromara/dongle",
@@ -4493,7 +4593,7 @@
           {
             "name": "github.com/eclipse/paho.golang",
             "purl": "",
-            "version": "v0.23.0"
+            "version": "v0.24.0"
           },
           {
             "name": "github.com/elithrar/simple-scrypt",
@@ -4523,7 +4623,7 @@
           {
             "name": "github.com/felixge/httpsnoop",
             "purl": "",
-            "version": "v1.1.0"
+            "version": "v1.0.4"
           },
           {
             "name": "github.com/flynn/noise",
@@ -4554,11 +4654,6 @@
             "name": "github.com/geoffgarside/ber",
             "purl": "",
             "version": "v1.2.0"
-          },
-          {
-            "name": "github.com/gitploy-io/cronexpr",
-            "purl": "",
-            "version": "v0.2.2"
           },
           {
             "name": "github.com/go-chi/chi/v5",
@@ -4628,7 +4723,7 @@
           {
             "name": "github.com/gofrs/flock",
             "purl": "",
-            "version": "v0.13.0"
+            "version": "v0.13.2"
           },
           {
             "name": "github.com/gogo/protobuf",
@@ -4638,7 +4733,7 @@
           {
             "name": "github.com/golang-jwt/jwt/v5",
             "purl": "",
-            "version": "v5.3.1"
+            "version": "v5.4.0"
           },
           {
             "name": "github.com/google/btree",
@@ -4684,6 +4779,11 @@
             "name": "github.com/gorilla/websocket",
             "purl": "",
             "version": "v1.5.3"
+          },
+          {
+            "name": "github.com/hashicorp/cronexpr",
+            "purl": "",
+            "version": "v1.1.3"
           },
           {
             "name": "github.com/hashicorp/errwrap",
@@ -4833,12 +4933,12 @@
           {
             "name": "github.com/mattn/go-colorable",
             "purl": "",
-            "version": "v0.1.15"
+            "version": "v0.1.16"
           },
           {
             "name": "github.com/mattn/go-isatty",
             "purl": "",
-            "version": "v0.0.22"
+            "version": "v0.0.24"
           },
           {
             "name": "github.com/mattn/go-runewidth",
@@ -4886,6 +4986,21 @@
             "version": "v1.1.0"
           },
           {
+            "name": "github.com/moby/docker-image-spec",
+            "purl": "",
+            "version": "v1.3.1"
+          },
+          {
+            "name": "github.com/moby/moby/api",
+            "purl": "",
+            "version": "v1.57.0"
+          },
+          {
+            "name": "github.com/moby/moby/client",
+            "purl": "",
+            "version": "v0.6.3"
+          },
+          {
             "name": "github.com/munnerz/goautoneg",
             "purl": "",
             "version": "v0.0.0-20191010083416-a7dc8b61c822"
@@ -4898,12 +5013,12 @@
           {
             "name": "github.com/ncruces/go-sqlite3",
             "purl": "",
-            "version": "v0.35.1"
+            "version": "v0.38.2"
           },
           {
-            "name": "github.com/ncruces/go-sqlite3-wasm/v3",
+            "name": "github.com/ncruces/go-sqlite3-wasm/v6",
             "purl": "",
-            "version": "v3.1.35302"
+            "version": "v6.7.35401"
           },
           {
             "name": "github.com/ncruces/julianday",
@@ -4918,7 +5033,7 @@
           {
             "name": "github.com/nicholas-fedor/shoutrrr",
             "purl": "",
-            "version": "v0.16.1"
+            "version": "v0.25.1"
           },
           {
             "name": "github.com/nwaples/rardecode/v2",
@@ -4929,6 +5044,16 @@
             "name": "github.com/oklog/ulid/v2",
             "purl": "",
             "version": "v2.1.2"
+          },
+          {
+            "name": "github.com/opencontainers/go-digest",
+            "purl": "",
+            "version": "v1.0.0"
+          },
+          {
+            "name": "github.com/opencontainers/image-spec",
+            "purl": "",
+            "version": "v1.1.1"
           },
           {
             "name": "github.com/oracle/oci-go-sdk/v65",
@@ -4983,7 +5108,7 @@
           {
             "name": "github.com/pkg/sftp",
             "purl": "",
-            "version": "v1.13.10"
+            "version": "v1.13.13"
           },
           {
             "name": "github.com/pkg/xattr",
@@ -4998,22 +5123,22 @@
           {
             "name": "github.com/prometheus/client_golang",
             "purl": "",
-            "version": "v1.23.2"
+            "version": "v1.25.0"
           },
           {
             "name": "github.com/prometheus/client_model",
             "purl": "",
-            "version": "v0.6.2"
+            "version": "v0.6.3"
           },
           {
             "name": "github.com/prometheus/common",
             "purl": "",
-            "version": "v0.69.0"
+            "version": "v0.72.1"
           },
           {
             "name": "github.com/prometheus/procfs",
             "purl": "",
-            "version": "v0.21.0"
+            "version": "v0.22.0"
           },
           {
             "name": "github.com/putdotio/go-putio/putio",
@@ -5258,7 +5383,7 @@
           {
             "name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
             "purl": "",
-            "version": "v0.70.0"
+            "version": "v0.60.0"
           },
           {
             "name": "go.opentelemetry.io/otel",
@@ -5328,7 +5453,12 @@
           {
             "name": "golang.org/x/crypto",
             "purl": "",
-            "version": "v0.53.0"
+            "version": "v0.60.0"
+          },
+          {
+            "name": "golang.org/x/crypto/openpgp",
+            "purl": "",
+            "version": "v0.1.0-deprecated"
           },
           {
             "name": "golang.org/x/exp",
@@ -5343,12 +5473,12 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.56.0"
+            "version": "v0.63.0"
           },
           {
             "name": "golang.org/x/oauth2",
             "purl": "",
-            "version": "v0.37.0"
+            "version": "v0.38.0"
           },
           {
             "name": "golang.org/x/sync",
@@ -5358,17 +5488,17 @@
           {
             "name": "golang.org/x/sys",
             "purl": "",
-            "version": "v0.46.0"
+            "version": "v0.50.0"
           },
           {
             "name": "golang.org/x/term",
             "purl": "",
-            "version": "v0.44.0"
+            "version": "v0.48.0"
           },
           {
             "name": "golang.org/x/text",
             "purl": "",
-            "version": "v0.38.0"
+            "version": "v0.44.0"
           },
           {
             "name": "golang.org/x/time",
@@ -5388,22 +5518,22 @@
           {
             "name": "google.golang.org/genproto/googleapis/api",
             "purl": "",
-            "version": "v0.0.0-20260622175928-b703f567277d"
+            "version": "v0.0.0-20261202194610-22e8acf14972"
           },
           {
             "name": "google.golang.org/genproto/googleapis/rpc",
             "purl": "",
-            "version": "v0.0.0-20260622175928-b703f567277d"
+            "version": "v0.0.0-20261202194610-22e8acf14972"
           },
           {
             "name": "google.golang.org/grpc",
             "purl": "",
-            "version": "v1.81.1"
+            "version": "v1.85.0"
           },
           {
             "name": "google.golang.org/protobuf",
             "purl": "",
-            "version": "v1.36.11"
+            "version": "v1.36.12"
           },
           {
             "name": "gopkg.in/ini.v1",
@@ -5429,6 +5559,26 @@
             "name": "gopkg.in/yaml.v3",
             "purl": "",
             "version": "v3.0.1"
+          },
+          {
+            "name": "mellium.im/reader",
+            "purl": "",
+            "version": "v0.1.0"
+          },
+          {
+            "name": "mellium.im/sasl",
+            "purl": "",
+            "version": "v0.3.2"
+          },
+          {
+            "name": "mellium.im/xmlstream",
+            "purl": "",
+            "version": "v0.15.4"
+          },
+          {
+            "name": "mellium.im/xmpp",
+            "purl": "",
+            "version": "v0.23.0"
           },
           {
             "name": "moul.io/http2curl/v2",
@@ -5487,14 +5637,14 @@
       "summary": {
         "dotnet": 0,
         "freebsd": 44,
-        "go": 294,
+        "go": 309,
         "java": 0,
         "node": 0,
         "php": 0,
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 338
+        "total": 353
       }
     }
   }
